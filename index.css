@@ -1,0 +1,40 @@
+.roboto-text {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+
+body{
+    color: #fff;
+    background-color: #1f2937;
+}
+
+.button-class{
+    margin-bottom: 30px;
+    border: 1px #fff;
+}
+
+
+hr {
+    display: block;
+    height: 0.5px;
+    border: 0;
+    border-top: 0.5px solid #fff;
+    margin: 1em 0;
+    padding: 0;
+}
+input{
+    background-color: #273549;
+    border-radius: 6px ;
+    border: 3px solid #273549;
+    color:#4adf86;
+}
+#password-generator-btn{
+    background-color: #4adf86;
+    color: #fff;
+    border: 3px solid #4adf86;
+    border-radius: 3px;
+}
